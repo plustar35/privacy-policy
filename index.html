@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隐私政策 - 商品图抓取助手</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      color: #333; background: #f9fafb; line-height: 1.8;
+    }
+    .container { max-width: 680px; margin: 0 auto; padding: 48px 24px; }
+    h1 { font-size: 28px; margin-bottom: 8px; }
+    .updated { font-size: 14px; color: #888; margin-bottom: 32px; }
+    h2 { font-size: 18px; margin: 28px 0 8px; }
+    p, ul { font-size: 15px; margin-bottom: 12px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 4px; }
+    .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #e5e7eb; font-size: 13px; color: #999; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>隐私政策</h1>
+    <p class="updated">最后更新日期：2026年3月14日</p>
+
+    <p>「商品图抓取助手」（以下简称"本插件"）尊重并保护用户隐私。本隐私政策说明本插件如何处理您的信息。</p>
+
+    <h2>信息收集</h2>
+    <p>本插件<strong>不收集、不存储、不传输任何用户个人信息</strong>。具体而言：</p>
+    <ul>
+      <li>不收集用户的姓名、邮箱、手机号等身份信息</li>
+      <li>不收集浏览历史或搜索记录</li>
+      <li>不使用 Cookie 或任何追踪技术</li>
+      <li>不包含任何分析统计工具</li>
+    </ul>
+
+    <h2>数据处理</h2>
+    <p>本插件的所有功能均在用户本地浏览器中完成：</p>
+    <ul>
+      <li>图片抓取：仅在用户主动点击时，从当前商品页面 DOM 中提取图片 URL</li>
+      <li>图片下载：直接从电商平台 CDN 下载原图，不经过任何第三方服务器</li>
+      <li>长图拼接：在浏览器本地使用 OffscreenCanvas 完成，不上传任何图片</li>
+      <li>ZIP 打包：在浏览器本地使用 JSZip 完成，数据不离开用户设备</li>
+    </ul>
+
+    <h2>权限说明</h2>
+    <ul>
+      <li><strong>activeTab</strong>：用于在用户点击插件时访问当前标签页内容</li>
+      <li><strong>scripting</strong>：用于向商品页面注入图片提取脚本</li>
+      <li><strong>downloads</strong>：用于将打包后的 ZIP 文件保存到用户本地</li>
+      <li><strong>host_permissions</strong>：用于从电商平台 CDN 下载原始图片</li>
+    </ul>
+
+    <h2>第三方服务</h2>
+    <p>本插件不使用任何第三方服务、不包含广告、不进行任何网络请求（除从电商 CDN 下载用户请求的图片外）。</p>
+
+    <h2>政策变更</h2>
+    <p>如本隐私政策有变更，我们会在此页面更新。建议您定期查看。</p>
+
+    <h2>联系方式</h2>
+    <p>如有任何隐私相关问题，请通过 GitHub Issues 联系我们：<br>
+      <a href="https://github.com/plustar35/ecommerce_pic/issues">https://github.com/plustar35/ecommerce_pic/issues</a>
+    </p>
+
+    <div class="footer">© 2026 商品图抓取助手 - 电商图片一键下载</div>
+  </div>
+</body>
+</html>
